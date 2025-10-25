@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Druid Metrics Dashboard</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f4f4;
+            margin: 0;
+            padding: 20px;
+            color: #333;
+        }
+        h1 {
+            color: #5A5A5A;
+        }
+        #metrics {
+            margin-top: 20px;
+            padding: 10px;
+            background: #fff;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        .metric {
+            border-bottom: 1px solid #eee;
+            padding: 10px;
+            font-size: 16px;
+            white-space: pre-wrap; /* Preserve line breaks */
+        }
+        .metric:last-child {
+            border-bottom: none;
+        }
+    </style>
+    <script src="/socket.io/socket.io.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const socket = io(); // Connect to WebSocket
+            socket.on('new_metric', function(data) {
+                const metricsElement = document.getElementById('metrics');
+                const entry = document.createElement('div');
+                entry.classList.add('metric');
+                // Format JSON data with indentation for readability
+                const formattedData = JSON.stringify(data, null, 2);
+                entry.textContent = `Time: ${new Date().toLocaleTimeString()} - Data: ${formattedData}`;
+                metricsElement.appendChild(entry);
+            });
+        });
+    </script>
+</head>
+<body>
+    <h1>Druid Metrics Dashboard</h1>
+    <div id="metrics">Waiting for metrics...</div>
+</body>
+</html>

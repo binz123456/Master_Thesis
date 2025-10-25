@@ -1,0 +1,1 @@
+[2024-07-08 01:43:33,029] INFO Unable to read additional data from client, it probably closed the socket: address = /127.0.0.1:63944, session = 0x100037fda020001 (org.apache.zookeeper.server.NIOServerCnxn)

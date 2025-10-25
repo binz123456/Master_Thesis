@@ -1,0 +1,3 @@
+[2024-05-19 04:13:19,634] INFO [Controller id=0 epoch=10] Sending UpdateMetadata request to brokers HashSet(0) for 0 partitions (state.change.logger)
+[2024-05-19 04:13:19,646] INFO [Controller id=0 epoch=10] Sending LeaderAndIsr request to broker 0 with 1 become-leader and 0 become-follower partitions (state.change.logger)
+[2024-05-19 04:13:19,647] INFO [Controller id=0 epoch=10] Sending UpdateMetadata request to brokers HashSet(0) for 1 partitions (state.change.logger)

@@ -1,0 +1,4 @@
+[2024-05-19 15:26:04,114] INFO [Broker id=0] Handling LeaderAndIsr request correlationId 1 from controller 0 for 1 partitions (state.change.logger)
+[2024-05-19 15:26:04,125] INFO [Broker id=0] Ignoring LeaderAndIsr request from controller 0 with correlation id 1 epoch 10 for partition wikipedia-events-0 since its associated leader epoch 0 matches the current leader epoch (state.change.logger)
+[2024-05-19 15:26:04,143] INFO [Broker id=0] Finished LeaderAndIsr request in 31ms correlationId 1 from controller 0 for 1 partitions (state.change.logger)
+[2024-05-19 15:26:04,155] INFO [Broker id=0] Add 1 partitions and deleted 0 partitions from metadata cache in response to UpdateMetadata request sent by controller 0 epoch 10 with correlation id 2 (state.change.logger)

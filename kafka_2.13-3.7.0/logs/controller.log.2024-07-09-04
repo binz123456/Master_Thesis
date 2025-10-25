@@ -1,0 +1,19 @@
+[2024-07-09 04:23:01,175] WARN [RequestSendThread controllerId=0] Controller 0's connection to broker wstud-rot-32.sgsnet.se:9092 (id: 0 rack: null) was unsuccessful (kafka.controller.RequestSendThread)
+java.net.SocketTimeoutException: Failed to connect within 30000 ms
+	at kafka.controller.RequestSendThread.brokerReady(ControllerChannelManager.scala:299)
+	at kafka.controller.RequestSendThread.doWork(ControllerChannelManager.scala:251)
+	at org.apache.kafka.server.util.ShutdownableThread.run(ShutdownableThread.java:131)
+[2024-07-09 04:34:11,963] WARN [RequestSendThread controllerId=0] Controller 0's connection to broker wstud-rot-32.sgsnet.se:9092 (id: 0 rack: null) was unsuccessful (kafka.controller.RequestSendThread)
+java.net.SocketTimeoutException: Failed to connect within 30000 ms
+	at kafka.controller.RequestSendThread.brokerReady(ControllerChannelManager.scala:299)
+	at kafka.controller.RequestSendThread.doWork(ControllerChannelManager.scala:251)
+	at org.apache.kafka.server.util.ShutdownableThread.run(ShutdownableThread.java:131)
+[2024-07-09 04:37:05,125] WARN [RequestSendThread controllerId=0] Controller 0's connection to broker wstud-rot-32.sgsnet.se:9092 (id: 0 rack: null) was unsuccessful (kafka.controller.RequestSendThread)
+java.net.SocketTimeoutException: Failed to connect within 30000 ms
+	at kafka.controller.RequestSendThread.brokerReady(ControllerChannelManager.scala:299)
+	at kafka.controller.RequestSendThread.doWork(ControllerChannelManager.scala:251)
+	at org.apache.kafka.server.util.ShutdownableThread.run(ShutdownableThread.java:131)
+[2024-07-09 04:37:31,770] INFO [Controller id=0] Processing automatic preferred replica leader election (kafka.controller.KafkaController)
+[2024-07-09 04:37:31,771] TRACE [Controller id=0] Checking need to trigger auto leader balancing (kafka.controller.KafkaController)
+[2024-07-09 04:37:31,790] DEBUG [Controller id=0] Topics not in preferred replica for broker 0 Map() (kafka.controller.KafkaController)
+[2024-07-09 04:37:31,791] TRACE [Controller id=0] Leader imbalance ratio for broker 0 is 0.0 (kafka.controller.KafkaController)

@@ -1,0 +1,14 @@
+[2024-05-16 01:28:47,811] WARN Client session timed out, have not heard from server in 12634ms for session id 0x1000038cb290001 (org.apache.zookeeper.ClientCnxn)
+[2024-05-16 01:28:48,078] WARN Session 0x1000038cb290001 for server localhost/0:0:0:0:0:0:0:1:2182, Closing socket connection. Attempting reconnect except it is a SessionExpiredException. (org.apache.zookeeper.ClientCnxn)
+org.apache.zookeeper.ClientCnxn$SessionTimeoutException: Client session timed out, have not heard from server in 12634ms for session id 0x1000038cb290001
+	at org.apache.zookeeper.ClientCnxn$SendThread.run(ClientCnxn.java:1257)
+[2024-05-16 01:28:49,863] INFO Opening socket connection to server localhost/127.0.0.1:2182. (org.apache.zookeeper.ClientCnxn)
+[2024-05-16 01:28:49,865] INFO Socket connection established, initiating session, client: /127.0.0.1:58162, server: localhost/127.0.0.1:2182 (org.apache.zookeeper.ClientCnxn)
+[2024-05-16 01:28:49,886] INFO Session establishment complete on server localhost/127.0.0.1:2182, session id = 0x1000038cb290001, negotiated timeout = 18000 (org.apache.zookeeper.ClientCnxn)
+[2024-05-16 01:46:14,994] WARN Client session timed out, have not heard from server in 12145ms for session id 0x1000038cb290001 (org.apache.zookeeper.ClientCnxn)
+[2024-05-16 01:46:15,112] WARN Session 0x1000038cb290001 for server localhost/127.0.0.1:2182, Closing socket connection. Attempting reconnect except it is a SessionExpiredException. (org.apache.zookeeper.ClientCnxn)
+org.apache.zookeeper.ClientCnxn$SessionTimeoutException: Client session timed out, have not heard from server in 12145ms for session id 0x1000038cb290001
+	at org.apache.zookeeper.ClientCnxn$SendThread.run(ClientCnxn.java:1257)
+[2024-05-16 01:46:17,110] INFO Opening socket connection to server localhost/0:0:0:0:0:0:0:1:2182. (org.apache.zookeeper.ClientCnxn)
+[2024-05-16 01:46:17,111] INFO Socket connection established, initiating session, client: /0:0:0:0:0:0:0:1:58241, server: localhost/0:0:0:0:0:0:0:1:2182 (org.apache.zookeeper.ClientCnxn)
+[2024-05-16 01:46:17,127] INFO Session establishment complete on server localhost/0:0:0:0:0:0:0:1:2182, session id = 0x1000038cb290001, negotiated timeout = 18000 (org.apache.zookeeper.ClientCnxn)

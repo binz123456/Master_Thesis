@@ -1,0 +1,5 @@
+[2024-07-09 08:40:34,588] WARN [RequestSendThread controllerId=0] Controller 0's connection to broker wstud-rot-32.sgsnet.se:9092 (id: 0 rack: null) was unsuccessful (kafka.controller.RequestSendThread)
+java.net.SocketTimeoutException: Failed to connect within 30000 ms
+	at kafka.controller.RequestSendThread.brokerReady(ControllerChannelManager.scala:299)
+	at kafka.controller.RequestSendThread.doWork(ControllerChannelManager.scala:251)
+	at org.apache.kafka.server.util.ShutdownableThread.run(ShutdownableThread.java:131)

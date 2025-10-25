@@ -1,0 +1,2 @@
+[2024-08-18 11:05:53,043] INFO Unable to read additional data from client, it probably closed the socket: address = /127.0.0.1:58160, session = 0x100038f5cbb0002 (org.apache.zookeeper.server.NIOServerCnxn)
+[2024-08-18 11:06:12,991] INFO Expiring session 0x100038f5cbb0002, timeout of 18000ms exceeded (org.apache.zookeeper.server.ZooKeeperServer)

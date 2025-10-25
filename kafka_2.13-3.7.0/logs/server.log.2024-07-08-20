@@ -1,0 +1,2 @@
+[2024-07-08 20:36:09,010] INFO [Controller id=0, targetBrokerId=0] Disconnecting from node 0 due to socket connection setup timeout. The timeout value is 9337 ms. (org.apache.kafka.clients.NetworkClient)
+[2024-07-08 20:36:09,028] INFO [Controller id=0, targetBrokerId=0] Client requested connection close from node 0 (org.apache.kafka.clients.NetworkClient)

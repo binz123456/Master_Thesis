@@ -1,0 +1,8 @@
+[2024-07-09 04:23:01,116] INFO [Controller id=0, targetBrokerId=0] Node 0 disconnected. (org.apache.kafka.clients.NetworkClient)
+[2024-07-09 04:23:01,174] WARN [Controller id=0, targetBrokerId=0] Connection to node 0 (wstud-rot-32.sgsnet.se/46.239.81.32:9092) could not be established. Node may not be available. (org.apache.kafka.clients.NetworkClient)
+[2024-07-09 04:23:01,233] INFO [Controller id=0, targetBrokerId=0] Client requested connection close from node 0 (org.apache.kafka.clients.NetworkClient)
+[2024-07-09 04:34:11,961] INFO [Controller id=0, targetBrokerId=0] Node 0 disconnected. (org.apache.kafka.clients.NetworkClient)
+[2024-07-09 04:34:11,963] WARN [Controller id=0, targetBrokerId=0] Connection to node 0 (wstud-rot-32.sgsnet.se/46.239.81.32:9092) could not be established. Node may not be available. (org.apache.kafka.clients.NetworkClient)
+[2024-07-09 04:34:11,964] INFO [Controller id=0, targetBrokerId=0] Client requested connection close from node 0 (org.apache.kafka.clients.NetworkClient)
+[2024-07-09 04:37:04,959] INFO [Controller id=0, targetBrokerId=0] Disconnecting from node 0 due to socket connection setup timeout. The timeout value is 8927 ms. (org.apache.kafka.clients.NetworkClient)
+[2024-07-09 04:37:05,163] INFO [Controller id=0, targetBrokerId=0] Client requested connection close from node 0 (org.apache.kafka.clients.NetworkClient)

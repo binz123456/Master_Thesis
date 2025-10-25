@@ -1,0 +1,4 @@
+[2024-07-12 12:23:06,539] INFO Starting the log cleaner (kafka.log.LogCleaner)
+[2024-07-12 12:27:48,763] INFO Starting the log cleaner (kafka.log.LogCleaner)
+[2024-07-12 12:27:49,755] INFO Shutting down the log cleaner. (kafka.log.LogCleaner)
+[2024-07-12 12:30:01,400] INFO Starting the log cleaner (kafka.log.LogCleaner)

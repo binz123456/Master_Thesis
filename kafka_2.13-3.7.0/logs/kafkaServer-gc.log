@@ -1,0 +1,46 @@
+[2024-10-21T16:07:17.169+0200][gc,heap] Heap region size: 1M
+[2024-10-21T16:07:17.178+0200][gc     ] Using G1
+[2024-10-21T16:07:17.179+0200][gc,heap,coops] Heap address: 0x00000007c0000000, size: 1024 MB, Compressed Oops mode: Zero based, Oop shift amount: 3
+[2024-10-21T16:07:23.482+0200][gc,start     ] GC(0) Pause Young (Concurrent Start) (Metadata GC Threshold)
+[2024-10-21T16:07:23.483+0200][gc,task      ] GC(0) Using 13 workers of 13 for evacuation
+[2024-10-21T16:07:23.507+0200][gc,mmu       ] GC(0) MMU target violated: 21.0ms (20.0ms/21.0ms)
+[2024-10-21T16:07:23.507+0200][gc,phases    ] GC(0)   Pre Evacuate Collection Set: 0.0ms
+[2024-10-21T16:07:23.507+0200][gc,phases    ] GC(0)   Evacuate Collection Set: 22.2ms
+[2024-10-21T16:07:23.507+0200][gc,phases    ] GC(0)   Post Evacuate Collection Set: 1.0ms
+[2024-10-21T16:07:23.507+0200][gc,phases    ] GC(0)   Other: 2.4ms
+[2024-10-21T16:07:23.507+0200][gc,heap      ] GC(0) Eden regions: 47->0(44)
+[2024-10-21T16:07:23.507+0200][gc,heap      ] GC(0) Survivor regions: 0->7(7)
+[2024-10-21T16:07:23.507+0200][gc,heap      ] GC(0) Old regions: 0->1
+[2024-10-21T16:07:23.507+0200][gc,heap      ] GC(0) Humongous regions: 0->0
+[2024-10-21T16:07:23.507+0200][gc,metaspace ] GC(0) Metaspace: 20657K(21248K)->20657K(21248K) NonClass: 18472K(18944K)->18472K(18944K) Class: 2184K(2304K)->2184K(2304K)
+[2024-10-21T16:07:23.508+0200][gc           ] GC(0) Pause Young (Concurrent Start) (Metadata GC Threshold) 46M->7M(1024M) 25.835ms
+[2024-10-21T16:07:23.508+0200][gc,cpu       ] GC(0) User=0.03s Sys=0.02s Real=0.02s
+[2024-10-21T16:07:23.508+0200][gc           ] GC(1) Concurrent Cycle
+[2024-10-21T16:07:23.508+0200][gc,marking   ] GC(1) Concurrent Clear Claimed Marks
+[2024-10-21T16:07:23.508+0200][gc,marking   ] GC(1) Concurrent Clear Claimed Marks 0.039ms
+[2024-10-21T16:07:23.508+0200][gc,marking   ] GC(1) Concurrent Scan Root Regions
+[2024-10-21T16:07:23.511+0200][gc,marking   ] GC(1) Concurrent Scan Root Regions 2.923ms
+[2024-10-21T16:07:23.511+0200][gc,marking   ] GC(1) Concurrent Mark (6.350s)
+[2024-10-21T16:07:23.511+0200][gc,marking   ] GC(1) Concurrent Mark From Roots
+[2024-10-21T16:07:23.511+0200][gc,task      ] GC(1) Using 3 workers of 3 for marking
+[2024-10-21T16:07:23.513+0200][gc,marking   ] GC(1) Concurrent Mark From Roots 2.366ms
+[2024-10-21T16:07:23.513+0200][gc,marking   ] GC(1) Concurrent Preclean
+[2024-10-21T16:07:23.513+0200][gc,marking   ] GC(1) Concurrent Preclean 0.065ms
+[2024-10-21T16:07:23.513+0200][gc,marking   ] GC(1) Concurrent Mark (6.350s, 6.352s) 2.547ms
+[2024-10-21T16:07:23.514+0200][gc,start     ] GC(1) Pause Remark
+[2024-10-21T16:07:23.516+0200][gc,stringtable] GC(1) Cleaned string and symbol table, strings: 7840 processed, 0 removed, symbols: 65745 processed, 29 removed
+[2024-10-21T16:07:23.517+0200][gc            ] GC(1) Pause Remark 8M->8M(1024M) 3.458ms
+[2024-10-21T16:07:23.517+0200][gc,cpu        ] GC(1) User=0.02s Sys=0.00s Real=0.00s
+[2024-10-21T16:07:23.517+0200][gc,marking    ] GC(1) Concurrent Rebuild Remembered Sets
+[2024-10-21T16:07:23.519+0200][gc,marking    ] GC(1) Concurrent Rebuild Remembered Sets 1.411ms
+[2024-10-21T16:07:23.521+0200][gc,start      ] GC(1) Pause Cleanup
+[2024-10-21T16:07:23.521+0200][gc            ] GC(1) Pause Cleanup 8M->8M(1024M) 0.277ms
+[2024-10-21T16:07:23.521+0200][gc,cpu        ] GC(1) User=0.00s Sys=0.00s Real=0.00s
+[2024-10-21T16:07:23.522+0200][gc,marking    ] GC(1) Concurrent Cleanup for Next Mark
+[2024-10-21T16:07:23.528+0200][gc,marking    ] GC(1) Concurrent Cleanup for Next Mark 6.791ms
+[2024-10-21T16:07:23.528+0200][gc            ] GC(1) Concurrent Cycle 20.736ms
+[2024-10-21T16:07:24.768+0200][gc,heap,exit  ] Heap
+[2024-10-21T16:07:24.768+0200][gc,heap,exit  ]  garbage-first heap   total 1048576K, used 42892K [0x00000007c0000000, 0x0000000800000000)
+[2024-10-21T16:07:24.768+0200][gc,heap,exit  ]   region size 1024K, 42 young (43008K), 7 survivors (7168K)
+[2024-10-21T16:07:24.768+0200][gc,heap,exit  ]  Metaspace       used 27918K, capacity 28413K, committed 28796K, reserved 1075200K
+[2024-10-21T16:07:24.768+0200][gc,heap,exit  ]   class space    used 3120K, capacity 3349K, committed 3452K, reserved 1048576K

@@ -1,0 +1,7 @@
+[2024-05-16 17:53:43,585] INFO [Controller id=0 epoch=6] Sending UpdateMetadata request to brokers HashSet(0) for 0 partitions (state.change.logger)
+[2024-05-16 17:53:43,607] INFO [Controller id=0 epoch=6] Sending LeaderAndIsr request to broker 0 with 1 become-leader and 0 become-follower partitions (state.change.logger)
+[2024-05-16 17:53:43,631] INFO [Controller id=0 epoch=6] Sending UpdateMetadata request to brokers HashSet(0) for 1 partitions (state.change.logger)
+[2024-05-16 17:53:43,833] INFO [Broker id=0] Handling LeaderAndIsr request correlationId 1 from controller 0 for 1 partitions (state.change.logger)
+[2024-05-16 17:53:43,835] INFO [Broker id=0] Ignoring LeaderAndIsr request from controller 0 with correlation id 1 epoch 6 for partition wikipedia-events-0 since its associated leader epoch 0 matches the current leader epoch (state.change.logger)
+[2024-05-16 17:53:43,841] INFO [Broker id=0] Finished LeaderAndIsr request in 9ms correlationId 1 from controller 0 for 1 partitions (state.change.logger)
+[2024-05-16 17:53:43,845] INFO [Broker id=0] Add 1 partitions and deleted 0 partitions from metadata cache in response to UpdateMetadata request sent by controller 0 epoch 6 with correlation id 2 (state.change.logger)

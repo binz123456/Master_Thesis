@@ -1,0 +1,7 @@
+[2024-05-16 10:51:46,415] WARN Client session timed out, have not heard from server in 12068ms for session id 0x1000038cb290001 (org.apache.zookeeper.ClientCnxn)
+[2024-05-16 10:51:46,542] WARN Session 0x1000038cb290001 for server localhost/0:0:0:0:0:0:0:1:2182, Closing socket connection. Attempting reconnect except it is a SessionExpiredException. (org.apache.zookeeper.ClientCnxn)
+org.apache.zookeeper.ClientCnxn$SessionTimeoutException: Client session timed out, have not heard from server in 12068ms for session id 0x1000038cb290001
+	at org.apache.zookeeper.ClientCnxn$SendThread.run(ClientCnxn.java:1257)
+[2024-05-16 10:51:49,200] INFO Opening socket connection to server localhost/127.0.0.1:2182. (org.apache.zookeeper.ClientCnxn)
+[2024-05-16 10:51:49,212] INFO Socket connection established, initiating session, client: /127.0.0.1:59904, server: localhost/127.0.0.1:2182 (org.apache.zookeeper.ClientCnxn)
+[2024-05-16 10:51:49,297] INFO Session establishment complete on server localhost/127.0.0.1:2182, session id = 0x1000038cb290001, negotiated timeout = 18000 (org.apache.zookeeper.ClientCnxn)

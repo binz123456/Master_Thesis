@@ -1,0 +1,3 @@
+[2024-07-08 18:09:40,562] INFO Expiring session 0x10005ae54530000, timeout of 18000ms exceeded (org.apache.zookeeper.server.ZooKeeperServer)
+[2024-07-08 18:09:40,940] INFO Unable to read additional data from client, it probably closed the socket: address = /127.0.0.1:49570, session = 0x10005ae54530000 (org.apache.zookeeper.server.NIOServerCnxn)
+[2024-07-08 18:09:42,891] INFO Invalid session 0x10005ae54530000 for client /0:0:0:0:0:0:0:1:50912, probably expired (org.apache.zookeeper.server.ZooKeeperServer)

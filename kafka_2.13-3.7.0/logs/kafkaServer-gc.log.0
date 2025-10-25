@@ -1,0 +1,95 @@
+[2024-10-16T13:02:21.362+0200][gc,heap] Heap region size: 1M
+[2024-10-16T13:02:21.370+0200][gc     ] Using G1
+[2024-10-16T13:02:21.370+0200][gc,heap,coops] Heap address: 0x00000007c0000000, size: 1024 MB, Compressed Oops mode: Zero based, Oop shift amount: 3
+[2024-10-16T13:02:27.117+0200][gc,start     ] GC(0) Pause Young (Concurrent Start) (Metadata GC Threshold)
+[2024-10-16T13:02:27.118+0200][gc,task      ] GC(0) Using 13 workers of 13 for evacuation
+[2024-10-16T13:02:27.124+0200][gc,phases    ] GC(0)   Pre Evacuate Collection Set: 0.0ms
+[2024-10-16T13:02:27.124+0200][gc,phases    ] GC(0)   Evacuate Collection Set: 6.0ms
+[2024-10-16T13:02:27.124+0200][gc,phases    ] GC(0)   Post Evacuate Collection Set: 0.3ms
+[2024-10-16T13:02:27.124+0200][gc,phases    ] GC(0)   Other: 0.9ms
+[2024-10-16T13:02:27.124+0200][gc,heap      ] GC(0) Eden regions: 48->0(44)
+[2024-10-16T13:02:27.124+0200][gc,heap      ] GC(0) Survivor regions: 0->7(7)
+[2024-10-16T13:02:27.124+0200][gc,heap      ] GC(0) Old regions: 0->1
+[2024-10-16T13:02:27.124+0200][gc,heap      ] GC(0) Humongous regions: 0->0
+[2024-10-16T13:02:27.124+0200][gc,metaspace ] GC(0) Metaspace: 20667K(21248K)->20667K(21248K) NonClass: 18482K(18944K)->18482K(18944K) Class: 2184K(2304K)->2184K(2304K)
+[2024-10-16T13:02:27.124+0200][gc           ] GC(0) Pause Young (Concurrent Start) (Metadata GC Threshold) 47M->7M(1024M) 7.389ms
+[2024-10-16T13:02:27.124+0200][gc,cpu       ] GC(0) User=0.02s Sys=0.01s Real=0.01s
+[2024-10-16T13:02:27.124+0200][gc           ] GC(1) Concurrent Cycle
+[2024-10-16T13:02:27.125+0200][gc,marking   ] GC(1) Concurrent Clear Claimed Marks
+[2024-10-16T13:02:27.125+0200][gc,marking   ] GC(1) Concurrent Clear Claimed Marks 0.013ms
+[2024-10-16T13:02:27.125+0200][gc,marking   ] GC(1) Concurrent Scan Root Regions
+[2024-10-16T13:02:27.126+0200][gc,marking   ] GC(1) Concurrent Scan Root Regions 1.138ms
+[2024-10-16T13:02:27.126+0200][gc,marking   ] GC(1) Concurrent Mark (5.772s)
+[2024-10-16T13:02:27.126+0200][gc,marking   ] GC(1) Concurrent Mark From Roots
+[2024-10-16T13:02:27.126+0200][gc,task      ] GC(1) Using 3 workers of 3 for marking
+[2024-10-16T13:02:27.127+0200][gc,marking   ] GC(1) Concurrent Mark From Roots 0.892ms
+[2024-10-16T13:02:27.127+0200][gc,marking   ] GC(1) Concurrent Preclean
+[2024-10-16T13:02:27.127+0200][gc,marking   ] GC(1) Concurrent Preclean 0.038ms
+[2024-10-16T13:02:27.127+0200][gc,marking   ] GC(1) Concurrent Mark (5.772s, 5.773s) 0.981ms
+[2024-10-16T13:02:27.127+0200][gc,start     ] GC(1) Pause Remark
+[2024-10-16T13:02:27.129+0200][gc,stringtable] GC(1) Cleaned string and symbol table, strings: 7830 processed, 0 removed, symbols: 65676 processed, 29 removed
+[2024-10-16T13:02:27.129+0200][gc            ] GC(1) Pause Remark 8M->8M(1024M) 1.868ms
+[2024-10-16T13:02:27.129+0200][gc,cpu        ] GC(1) User=0.01s Sys=0.00s Real=0.00s
+[2024-10-16T13:02:27.129+0200][gc,marking    ] GC(1) Concurrent Rebuild Remembered Sets
+[2024-10-16T13:02:27.129+0200][gc,marking    ] GC(1) Concurrent Rebuild Remembered Sets 0.515ms
+[2024-10-16T13:02:27.129+0200][gc,start      ] GC(1) Pause Cleanup
+[2024-10-16T13:02:27.130+0200][gc            ] GC(1) Pause Cleanup 8M->8M(1024M) 0.132ms
+[2024-10-16T13:02:27.130+0200][gc,cpu        ] GC(1) User=0.00s Sys=0.00s Real=0.01s
+[2024-10-16T13:02:27.130+0200][gc,marking    ] GC(1) Concurrent Cleanup for Next Mark
+[2024-10-16T13:02:27.133+0200][gc,marking    ] GC(1) Concurrent Cleanup for Next Mark 3.546ms
+[2024-10-16T13:02:27.133+0200][gc            ] GC(1) Concurrent Cycle 8.695ms
+[2024-10-16T13:02:28.024+0200][gc,start      ] GC(2) Pause Young (Normal) (G1 Evacuation Pause)
+[2024-10-16T13:02:28.024+0200][gc,task       ] GC(2) Using 13 workers of 13 for evacuation
+[2024-10-16T13:02:28.028+0200][gc,phases     ] GC(2)   Pre Evacuate Collection Set: 0.0ms
+[2024-10-16T13:02:28.028+0200][gc,phases     ] GC(2)   Evacuate Collection Set: 3.6ms
+[2024-10-16T13:02:28.028+0200][gc,phases     ] GC(2)   Post Evacuate Collection Set: 0.4ms
+[2024-10-16T13:02:28.028+0200][gc,phases     ] GC(2)   Other: 0.1ms
+[2024-10-16T13:02:28.028+0200][gc,heap       ] GC(2) Eden regions: 44->0(49)
+[2024-10-16T13:02:28.028+0200][gc,heap       ] GC(2) Survivor regions: 7->2(7)
+[2024-10-16T13:02:28.028+0200][gc,heap       ] GC(2) Old regions: 1->8
+[2024-10-16T13:02:28.028+0200][gc,heap       ] GC(2) Humongous regions: 0->0
+[2024-10-16T13:02:28.028+0200][gc,metaspace  ] GC(2) Metaspace: 29639K(30588K)->29639K(30588K) NonClass: 26259K(26880K)->26259K(26880K) Class: 3379K(3708K)->3379K(3708K)
+[2024-10-16T13:02:28.028+0200][gc            ] GC(2) Pause Young (Normal) (G1 Evacuation Pause) 51M->9M(1024M) 4.279ms
+[2024-10-16T13:02:28.028+0200][gc,cpu        ] GC(2) User=0.04s Sys=0.01s Real=0.00s
+[2024-10-16T13:02:28.364+0200][gc,start      ] GC(3) Pause Young (Concurrent Start) (Metadata GC Threshold)
+[2024-10-16T13:02:28.364+0200][gc,task       ] GC(3) Using 13 workers of 13 for evacuation
+[2024-10-16T13:02:28.366+0200][gc,phases     ] GC(3)   Pre Evacuate Collection Set: 0.0ms
+[2024-10-16T13:02:28.366+0200][gc,phases     ] GC(3)   Evacuate Collection Set: 1.7ms
+[2024-10-16T13:02:28.366+0200][gc,phases     ] GC(3)   Post Evacuate Collection Set: 0.2ms
+[2024-10-16T13:02:28.366+0200][gc,phases     ] GC(3)   Other: 0.2ms
+[2024-10-16T13:02:28.366+0200][gc,heap       ] GC(3) Eden regions: 29->0(48)
+[2024-10-16T13:02:28.366+0200][gc,heap       ] GC(3) Survivor regions: 2->3(7)
+[2024-10-16T13:02:28.366+0200][gc,heap       ] GC(3) Old regions: 8->8
+[2024-10-16T13:02:28.366+0200][gc,heap       ] GC(3) Humongous regions: 129->129
+[2024-10-16T13:02:28.366+0200][gc,metaspace  ] GC(3) Metaspace: 34988K(36048K)->34988K(36048K) NonClass: 31085K(31700K)->31085K(31700K) Class: 3902K(4348K)->3902K(4348K)
+[2024-10-16T13:02:28.366+0200][gc            ] GC(3) Pause Young (Concurrent Start) (Metadata GC Threshold) 167M->139M(1024M) 2.164ms
+[2024-10-16T13:02:28.366+0200][gc,cpu        ] GC(3) User=0.02s Sys=0.00s Real=0.00s
+[2024-10-16T13:02:28.366+0200][gc            ] GC(4) Concurrent Cycle
+[2024-10-16T13:02:28.366+0200][gc,marking    ] GC(4) Concurrent Clear Claimed Marks
+[2024-10-16T13:02:28.366+0200][gc,marking    ] GC(4) Concurrent Clear Claimed Marks 0.012ms
+[2024-10-16T13:02:28.366+0200][gc,marking    ] GC(4) Concurrent Scan Root Regions
+[2024-10-16T13:02:28.367+0200][gc,marking    ] GC(4) Concurrent Scan Root Regions 0.785ms
+[2024-10-16T13:02:28.367+0200][gc,marking    ] GC(4) Concurrent Mark (7.012s)
+[2024-10-16T13:02:28.367+0200][gc,marking    ] GC(4) Concurrent Mark From Roots
+[2024-10-16T13:02:28.367+0200][gc,task       ] GC(4) Using 3 workers of 3 for marking
+[2024-10-16T13:02:28.369+0200][gc,marking    ] GC(4) Concurrent Mark From Roots 2.909ms
+[2024-10-16T13:02:28.369+0200][gc,marking    ] GC(4) Concurrent Preclean
+[2024-10-16T13:02:28.370+0200][gc,marking    ] GC(4) Concurrent Preclean 0.041ms
+[2024-10-16T13:02:28.370+0200][gc,marking    ] GC(4) Concurrent Mark (7.012s, 7.015s) 2.982ms
+[2024-10-16T13:02:28.370+0200][gc,start      ] GC(4) Pause Remark
+[2024-10-16T13:02:28.371+0200][gc,stringtable] GC(4) Cleaned string and symbol table, strings: 11313 processed, 10 removed, symbols: 101184 processed, 28 removed
+[2024-10-16T13:02:28.372+0200][gc            ] GC(4) Pause Remark 140M->140M(1024M) 1.875ms
+[2024-10-16T13:02:28.372+0200][gc,cpu        ] GC(4) User=0.02s Sys=0.00s Real=0.00s
+[2024-10-16T13:02:28.372+0200][gc,marking    ] GC(4) Concurrent Rebuild Remembered Sets
+[2024-10-16T13:02:28.373+0200][gc,marking    ] GC(4) Concurrent Rebuild Remembered Sets 1.631ms
+[2024-10-16T13:02:28.373+0200][gc,start      ] GC(4) Pause Cleanup
+[2024-10-16T13:02:28.374+0200][gc            ] GC(4) Pause Cleanup 141M->141M(1024M) 0.153ms
+[2024-10-16T13:02:28.374+0200][gc,cpu        ] GC(4) User=0.00s Sys=0.00s Real=0.00s
+[2024-10-16T13:02:28.374+0200][gc,marking    ] GC(4) Concurrent Cleanup for Next Mark
+[2024-10-16T13:02:28.376+0200][gc,marking    ] GC(4) Concurrent Cleanup for Next Mark 2.900ms
+[2024-10-16T13:02:28.377+0200][gc            ] GC(4) Concurrent Cycle 10.794ms
+[2024-10-16T13:02:29.098+0200][gc,heap,exit  ] Heap
+[2024-10-16T13:02:29.098+0200][gc,heap,exit  ]  garbage-first heap   total 1048576K, used 188981K [0x00000007c0000000, 0x0000000800000000)
+[2024-10-16T13:02:29.098+0200][gc,heap,exit  ]   region size 1024K, 49 young (50176K), 3 survivors (3072K)
+[2024-10-16T13:02:29.098+0200][gc,heap,exit  ]  Metaspace       used 41470K, capacity 42773K, committed 42960K, reserved 1087488K
+[2024-10-16T13:02:29.098+0200][gc,heap,exit  ]   class space    used 4731K, capacity 5321K, committed 5372K, reserved 1048576K

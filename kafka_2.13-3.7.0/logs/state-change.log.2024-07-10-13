@@ -1,0 +1,8 @@
+[2024-07-10 13:29:34,537] INFO [Controller id=0 epoch=26] Sending UpdateMetadata request to brokers HashSet(0) for 0 partitions (state.change.logger)
+[2024-07-10 13:29:34,562] INFO [Controller id=0 epoch=26] Sending LeaderAndIsr request to broker 0 with 1 become-leader and 0 become-follower partitions (state.change.logger)
+[2024-07-10 13:29:34,564] INFO [Controller id=0 epoch=26] Sending UpdateMetadata request to brokers HashSet(0) for 1 partitions (state.change.logger)
+[2024-07-10 13:29:34,718] INFO [Broker id=0] Handling LeaderAndIsr request correlationId 1 from controller 0 for 1 partitions (state.change.logger)
+[2024-07-10 13:29:34,733] INFO [Broker id=0] Stopped fetchers as part of LeaderAndIsr request correlationId 1 from controller 0 epoch 26 as part of the become-leader transition for 1 partitions (state.change.logger)
+[2024-07-10 13:29:34,741] INFO [Broker id=0] Leader wikipedia-events-0 with topic id Some(IMEe9_EITImDLEIMZGCXiw) starts at leader epoch 0 from offset 496997 with partition epoch 0, high watermark 496997, ISR [0], adding replicas [] and removing replicas [] . Previous leader None and previous leader epoch was -1. (state.change.logger)
+[2024-07-10 13:29:34,750] INFO [Broker id=0] Finished LeaderAndIsr request in 32ms correlationId 1 from controller 0 for 1 partitions (state.change.logger)
+[2024-07-10 13:29:34,778] INFO [Broker id=0] Add 1 partitions and deleted 0 partitions from metadata cache in response to UpdateMetadata request sent by controller 0 epoch 26 with correlation id 2 (state.change.logger)
